@@ -47,6 +47,7 @@
 * [Bluesky](https://bsky.social) - The beloved social network and main ATProto platform.
 * [Blue Place](https://place.blue/) - Massive real-time collaborative canvas.
 * [Bookhive](https://bookhive.buzz/) - Goodreads alternative.
+* [Kairon](https://readkairon.com) - Free Android and Amazon Fire ebook reader with an optional BookSky social tab.
 * [Frontpage](https://frontpage.fyi/) - Federated link aggregator.
 * [GrayHaze](https://grayhaze.live/about) - Live streaming service (alpha).
 * [Linkat](https://linkat.blue/) - Link in bio for Bluesky.
