@@ -80,6 +80,8 @@ For more Bluesky tools, check [Awesome Bluesky](https://github.com/notjuliet/awe
 * [ONYX](https://onyxhq.us) - Bluesky-native, AT-Protocol post scheduler with AI-assisted drafting, analytics, and free Bluesky tools. $7/mo flat, free tier.
 * [ShopSavvy for Bluesky](https://github.com/shopsavvy/bluesky-shopsavvy) - AT Protocol suite: reactive mention bot for real-time price lookups, a custom deals feed generator, and a daily deal poster.
 
+* [Bluesky PR Monitor](https://github.com/deepakprashadshukla/bluesky-pr-monitor) - Read-only Python CLI and MCP server for discovering public editorial requests, with configurable author feeds, bounded Jetstream sampling, and optional filtering for explicitly invited email replies.
+
 ## Lexicons
 
 Lexicon is a schema definition language used to describe atproto records, HTTP endpoints (XRPC), and event stream messages.
