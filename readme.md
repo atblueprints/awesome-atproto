@@ -79,6 +79,7 @@ For more Bluesky tools, check [Awesome Bluesky](https://github.com/notjuliet/awe
 * [OpenPost](https://github.com/rodrgds/openpost) - Self-hosted social publishing tool that schedules posts to Bluesky through AT Protocol alongside other networks.
 * [ONYX](https://onyxhq.us) - Bluesky-native, AT-Protocol post scheduler with AI-assisted drafting, analytics, and free Bluesky tools. $7/mo flat, free tier.
 * [ShopSavvy for Bluesky](https://github.com/shopsavvy/bluesky-shopsavvy) - AT Protocol suite: reactive mention bot for real-time price lookups, a custom deals feed generator, and a daily deal poster.
+* [RepeatPost](https://www.repeatpost.com/bluesky) - Social media scheduler that publishes to Bluesky through AT Protocol, alongside Mastodon, Threads and 12 other platforms. Free plan available.
 
 ## Lexicons
 
