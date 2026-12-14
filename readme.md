@@ -70,7 +70,7 @@
 * [Starter Packs](https://www.starterpacks.net/) - Search Bluesky starter packs and profiles.
 * [PDS self-hosting](https://atproto.com/guides/self-hosting) - Self-hosting a Bluesky PDS means running your own Personal Data Server that is capable of federating with the wider ATProto network.
 * [Bluesky-powered comments for any website](https://github.com/czue/bluesky-comments) - Embed Bluesky comments on your website easily ([announcement](https://www.coryzue.com/writing/bluesky-comments/)).
-* [Veto](https://ve2.app/) - Read public Bluesky feeds without signing in, hide repeated posts and review related stories.
+* [Veto](https://ve2.app/) - Free Bluesky reader that can set aside similar opinions in your feed for review, even when other people put them in different words.
 
 For more Bluesky tools, check [Awesome Bluesky](https://github.com/notjuliet/awesome-bluesky), a more exhaustive list of tools and clients available for Bluesky.
 
