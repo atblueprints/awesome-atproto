@@ -70,6 +70,7 @@
 * [Starter Packs](https://www.starterpacks.net/) - Search Bluesky starter packs and profiles.
 * [PDS self-hosting](https://atproto.com/guides/self-hosting) - Self-hosting a Bluesky PDS means running your own Personal Data Server that is capable of federating with the wider ATProto network.
 * [Bluesky-powered comments for any website](https://github.com/czue/bluesky-comments) - Embed Bluesky comments on your website easily ([announcement](https://www.coryzue.com/writing/bluesky-comments/)).
+* [Bluesky Scraper](https://apify.com/datarelay/bluesky-scraper) - Hosted export of posts by keyword, hashtag or account, profiles, followers and follows from the public AppView API, with new-mention and follower-change tracking between runs. Paid per result.
 
 For more Bluesky tools, check [Awesome Bluesky](https://github.com/notjuliet/awesome-bluesky), a more exhaustive list of tools and clients available for Bluesky.
 
