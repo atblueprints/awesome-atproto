@@ -75,6 +75,7 @@ For more Bluesky tools, check [Awesome Bluesky](https://github.com/notjuliet/awe
 
 ## Tools
 
+* [A1 Lane Post Check](https://a1lane.ai/tools/post-check) - Free, no-sign-up tool to check whether a public Bluesky post is live and inspect what the AT Protocol endpoint returns.
 * [ATFile](https://github.com/ziodotsh/atfile) - Store and retrieve files on the ATmosphere.
 * [OpenPost](https://github.com/rodrgds/openpost) - Self-hosted social publishing tool that schedules posts to Bluesky through AT Protocol alongside other networks.
 * [ONYX](https://onyxhq.us) - Bluesky-native, AT-Protocol post scheduler with AI-assisted drafting, analytics, and free Bluesky tools. $7/mo flat, free tier.
