@@ -70,6 +70,7 @@
 * [Starter Packs](https://www.starterpacks.net/) - Search Bluesky starter packs and profiles.
 * [PDS self-hosting](https://atproto.com/guides/self-hosting) - Self-hosting a Bluesky PDS means running your own Personal Data Server that is capable of federating with the wider ATProto network.
 * [Bluesky-powered comments for any website](https://github.com/czue/bluesky-comments) - Embed Bluesky comments on your website easily ([announcement](https://www.coryzue.com/writing/bluesky-comments/)).
+* [BiFrost](https://github.com/nickmorell/bifrost) - Free, open-source native desktop client for Bluesky on Windows, macOS and Linux, with opt-in integrations for Atmosphere apps like Streamplace and Tangled.
 
 For more Bluesky tools, check [Awesome Bluesky](https://github.com/notjuliet/awesome-bluesky), a more exhaustive list of tools and clients available for Bluesky.
 
